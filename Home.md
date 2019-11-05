@@ -1,7 +1,7 @@
-Welcome to the trallo wiki!
+Welcome to the trallo wiki! :)
 
 # Trallo Design Documents
----
+
 [Trallo Live](#)
 - [MVP list](https://github.com/alfredosumosav/trallo/wiki/mvp-list)
 - [Schema](https://github.com/alfredosumosav/trallo/wiki/Schema)
