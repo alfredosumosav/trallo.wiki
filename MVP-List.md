@@ -24,14 +24,14 @@ Trallo, a [Trello](https://trello.com/) clone, is a project management web appli
 - Logged in users can copy or move lists inside a board
 - Logged in users can copy or move cards to other lists
 
-### 5. Sharing Boards (11/14/2019, 1-2 days)
-- Users can share their board with other users (they are board members)
-- Board members can create, update or delete lists or cards
-- Admin of a board can deny permissions to board members
-
-### 6. Comments and Due Dates (11/15/2019, 1-2 days)
+### 5. Comments and Due Dates (11/15/2019, 1-2 days)
 - Members of a board can add comments to cards
 - Members of a board can set due dates on cards
 - Comment authors can edit or delete their comments
+
+### 6. Sharing Boards (11/14/2019, 1-2 days)
+- Users can share their board with other users (they are board members)
+- Board members can create, update or delete lists or cards
+- Admin of a board can deny permissions to board members
 
 ### 7. Production README (11/15/2019, 0.5 days)
