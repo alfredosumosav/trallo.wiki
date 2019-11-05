@@ -22,7 +22,7 @@
 ### `lists`
 - `POST api/lists` - creates a list
 - `PATCH /api/lists/:id` - updates a list
-- `DELETE /api/lists/:id` - deletes a board
+- `DELETE /api/lists/:id` - deletes a list
 
 ### `cards`
 - `POST api/cards` - creates a card
