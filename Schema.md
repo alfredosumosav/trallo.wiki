@@ -44,7 +44,7 @@
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null, indexed, unique      |
 | `description` | text      |                                |
-| `due_date`    | datetime  | not null                       |
+| `due_date`    | datetime  |                                |
 | `board_id`    | integer   | not null, indexed, foreign key |
 | `list_id`     | integer   | not null, indexed, foreign key |
 | `author_id`   | integer   | not null, indexed, foreign key |
