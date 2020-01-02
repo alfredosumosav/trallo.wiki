@@ -45,13 +45,16 @@
 | `title`       | string    | not null, indexed, unique      |
 | `description` | text      |                                |
 | `due_date`    | datetime  | not null                       |
+| `board_id`    | integer   | not null, indexed, foreign key |
 | `list_id`     | integer   | not null, indexed, foreign key |
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 - index on `title, unique: true`
+- index on `board_id`
 - index on `list_id`
 - index on `author_id`
+- `board_id` references `boards`
 - `list_id` references `lists`
 - `author_id` references `users`
 
