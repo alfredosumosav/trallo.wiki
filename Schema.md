@@ -42,7 +42,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `title`       | string    | not null, indexed, unique      |
+| `title`       | string    | not null, indexed              |
 | `description` | text      |                                |
 | `due_date`    | datetime  |                                |
 | `board_id`    | integer   | not null, indexed, foreign key |
@@ -50,7 +50,7 @@
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-- index on `title, unique: true`
+- index on `title`
 - index on `board_id`
 - index on `list_id`
 - index on `author_id`
