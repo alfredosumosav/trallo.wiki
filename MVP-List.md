@@ -18,10 +18,7 @@ Trallo, a [Trello](https://trello.com/) clone, is a project management web appli
 
 ### 4. Lists & Cards (11/12/2019, 2 days)
 - Logged in users can create, update or delete lists within a board
-- Logged in users can create cards(tasks) within lists
-- Logged in users can add lists to boards
-- Logged in users can add cards to lists
-- Logged in users can copy or move lists inside a board
+- Logged in users can create, update or delete cards(tasks) within lists
 - Logged in users can copy or move cards to other lists
 
 ### 5. Comments and Due Dates (11/15/2019, 1-2 days)
