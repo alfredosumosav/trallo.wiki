@@ -63,7 +63,7 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `body`       | text      | not null                       |
-| `card_id`    | string    | not null, indexed, foreign key |
+| `card_id`    | integer   | not null, indexed, foreign key |
 | `author_id`  | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
